@@ -1,0 +1,32 @@
+{
+  "index.pck": {
+    "size": 255088916,
+    "parts": [
+      "index.pck.part000",
+      "index.pck.part001",
+      "index.pck.part002",
+      "index.pck.part003",
+      "index.pck.part004",
+      "index.pck.part005",
+      "index.pck.part006",
+      "index.pck.part007",
+      "index.pck.part008",
+      "index.pck.part009",
+      "index.pck.part010",
+      "index.pck.part011",
+      "index.pck.part012",
+      "index.pck.part013"
+    ],
+    "contentType": "application/octet-stream",
+    "sha256": "ca941a71a00a277549faeae4407d0b06fca4df232242b6cf6555870a966b2da5"
+  },
+  "index.side.wasm": {
+    "size": 36093103,
+    "parts": [
+      "index.side.wasm.part000",
+      "index.side.wasm.part001"
+    ],
+    "contentType": "application/wasm",
+    "sha256": "bb0d59ca28169db0ed0756e4bab1b4888eb570db1698e341d74748df541ec3be"
+  }
+}
